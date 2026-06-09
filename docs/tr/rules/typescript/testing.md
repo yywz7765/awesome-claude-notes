@@ -1,0 +1,23 @@
+---
+source_path: rules/typescript/testing.md
+paths: 
+---
+# TypeScript/JavaScript Testing
+
+> Bu dosya [common/testing.md](../common/testing.md) dosyasını TypeScript/JavaScript'e özgü içerikle genişletir.
+
+## E2E Testing
+
+Kritik kullanıcı akışları için E2E test framework'ü olarak **Playwright** kullan.
+
+## Agent Desteği
+
+- **e2e-runner** - Playwright E2E testing uzmanı
+
+## Kaynak belge
+- [İngilizce kanonik belge](../../../../rules/typescript/testing.md)
+
+## Gezinme
+- [Türkçe dokümantasyon](../../README.md)
+- [rules/README.md](../README.md)
+- [Katkı rehberi](../../../../CONTRIBUTING.md)
